@@ -1,0 +1,69 @@
+{
+ "type": "athlete",
+ "visible": true,
+ "competition": {
+  "name": "[Competition name]",
+  "short_name": "",
+  "display_name": "[Competition name]"
+ },
+ "event": {
+  "code": "K1M",
+  "name": "K1 Men"
+ },
+ "phase": {
+  "id": "demo-phase",
+  "name": "Semi-final",
+  "status": "running",
+  "ranking": "sum2",
+  "ranking_best": false,
+  "ranking_sum2": true,
+  "advance_count": 5,
+  "has_advance": true,
+  "complete": false
+ },
+ "group": {
+  "number": 3,
+  "of": 3,
+  "run_number": 2,
+  "has_runs": true,
+  "run_in_progress": true
+ },
+ "athlete": {
+  "bib": "14",
+  "first_name": "Tuomas",
+  "last_name": "Koskinen",
+  "name": "Tuomas Koskinen",
+  "club": "Lahden Melojat",
+  "club_short": "Lahden Melojat",
+  "has_club": true,
+  "position": 4,
+  "of": 5
+ },
+ "run": {
+  "number": 2,
+  "status": "on_water",
+  "on_water": true,
+  "scored": false,
+  "score": null,
+  "score_text": "",
+  "live_score": 1236.67,
+  "live_score_text": "1236.67",
+  "judges": 3,
+  "judges_started": 3,
+  "judges_done": 0,
+  "held": false
+ },
+ "best": {
+  "has": true,
+  "score": 1104,
+  "score_text": "1104.00",
+  "is_new": false
+ },
+ "standing": {
+  "has": true,
+  "rank": 15,
+  "rank_text": "15",
+  "score": 1104,
+  "score_text": "1104.00"
+ }
+}

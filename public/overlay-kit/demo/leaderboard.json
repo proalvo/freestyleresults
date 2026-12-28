@@ -1,0 +1,569 @@
+{
+ "type": "leaderboard",
+ "visible": true,
+ "competition": {
+  "name": "[Competition name]",
+  "short_name": "",
+  "display_name": "[Competition name]"
+ },
+ "event": {
+  "code": "K1M",
+  "name": "K1 Men"
+ },
+ "phase": {
+  "id": "demo-phase",
+  "name": "Semi-final",
+  "status": "running",
+  "ranking": "sum2",
+  "ranking_best": false,
+  "ranking_sum2": true,
+  "advance_count": 5,
+  "has_advance": true,
+  "complete": false
+ },
+ "group": {
+  "number": 3,
+  "of": 3,
+  "run_number": 2,
+  "has_runs": true,
+  "run_in_progress": true
+ },
+ "run_columns": [
+  {
+   "number": 1
+  },
+  {
+   "number": 2
+  }
+ ],
+ "run_count": 2,
+ "rows": [
+  {
+   "bib": "2",
+   "first_name": "Juho",
+   "last_name": "Korhonen",
+   "name": "Juho Korhonen",
+   "club": "Tampereen Kanoottiklubi",
+   "club_short": "Tampereen Kanoottiklubi",
+   "has_club": true,
+   "ranked": true,
+   "rank": 1,
+   "rank_text": "1",
+   "total": 2566.33,
+   "total_text": "2566.33",
+   "on_water": false,
+   "q": true,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1357.5,
+     "score_text": "1357.50"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1208.83,
+     "score_text": "1208.83"
+    }
+   ]
+  },
+  {
+   "bib": "12",
+   "first_name": "Niko",
+   "last_name": "Salo",
+   "name": "Niko Salo",
+   "club": "Tampereen Kanoottiklubi",
+   "club_short": "Tampereen Kanoottiklubi",
+   "has_club": true,
+   "ranked": true,
+   "rank": 2,
+   "rank_text": "2",
+   "total": 2551.33,
+   "total_text": "2551.33",
+   "on_water": false,
+   "q": true,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1350,
+     "score_text": "1350.00"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1201.33,
+     "score_text": "1201.33"
+    }
+   ]
+  },
+  {
+   "bib": "5",
+   "first_name": "Lauri",
+   "last_name": "Heikkinen",
+   "name": "Lauri Heikkinen",
+   "club": "Jyväskylän Kanoottiseura",
+   "club_short": "Jyväskylän Kanoottiseura",
+   "has_club": true,
+   "ranked": true,
+   "rank": 3,
+   "rank_text": "3",
+   "total": 2494.16,
+   "total_text": "2494.16",
+   "on_water": false,
+   "q": true,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1288.33,
+     "score_text": "1288.33"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1205.83,
+     "score_text": "1205.83"
+    }
+   ]
+  },
+  {
+   "bib": "11",
+   "first_name": "Otto",
+   "last_name": "Lehtonen",
+   "name": "Otto Lehtonen",
+   "club": "Imatran Koskimelojat",
+   "club_short": "Imatran Koskimelojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 4,
+   "rank_text": "4",
+   "total": 2454,
+   "total_text": "2454.00",
+   "on_water": false,
+   "q": true,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1180,
+     "score_text": "1180.00"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1274,
+     "score_text": "1274.00"
+    }
+   ]
+  },
+  {
+   "bib": "1",
+   "first_name": "Aleksi",
+   "last_name": "Virtanen",
+   "name": "Aleksi Virtanen",
+   "club": "Helsingin Melojat",
+   "club_short": "Helsingin Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 5,
+   "rank_text": "5",
+   "total": 2446.5,
+   "total_text": "2446.50",
+   "on_water": false,
+   "q": true,
+   "cut": true,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1187.5,
+     "score_text": "1187.50"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1259,
+     "score_text": "1259.00"
+    }
+   ]
+  },
+  {
+   "bib": "13",
+   "first_name": "Matias",
+   "last_name": "Hämäläinen",
+   "name": "Matias Hämäläinen",
+   "club": "Oulun Melojat",
+   "club_short": "Oulun Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 6,
+   "rank_text": "6",
+   "total": 2441.5,
+   "total_text": "2441.50",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1311.33,
+     "score_text": "1311.33"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1130.17,
+     "score_text": "1130.17"
+    }
+   ]
+  },
+  {
+   "bib": "3",
+   "first_name": "Ville",
+   "last_name": "Mäkinen",
+   "name": "Ville Mäkinen",
+   "club": "Imatran Koskimelojat",
+   "club_short": "Imatran Koskimelojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 7,
+   "rank_text": "7",
+   "total": 2434,
+   "total_text": "2434.00",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1296.33,
+     "score_text": "1296.33"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1137.67,
+     "score_text": "1137.67"
+    }
+   ]
+  },
+  {
+   "bib": "10",
+   "first_name": "Mikko",
+   "last_name": "Laine",
+   "name": "Mikko Laine",
+   "club": "Helsingin Melojat",
+   "club_short": "Helsingin Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 8,
+   "rank_text": "8",
+   "total": 2431.33,
+   "total_text": "2431.33",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1176,
+     "score_text": "1176.00"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1255.33,
+     "score_text": "1255.33"
+    }
+   ]
+  },
+  {
+   "bib": "9",
+   "first_name": "Kenji",
+   "last_name": "Morita",
+   "name": "Kenji Morita",
+   "club": "Porin Melojat",
+   "club_short": "Porin Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 9,
+   "rank_text": "9",
+   "total": 2431.17,
+   "total_text": "2431.17",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1105.67,
+     "score_text": "1105.67"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1325.5,
+     "score_text": "1325.50"
+    }
+   ]
+  },
+  {
+   "bib": "7",
+   "first_name": "Sami",
+   "last_name": "Rantanen",
+   "name": "Sami Rantanen",
+   "club": "Lahden Melojat",
+   "club_short": "Lahden Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 10,
+   "rank_text": "10",
+   "total": 2378.67,
+   "total_text": "2378.67",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1205,
+     "score_text": "1205.00"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1173.67,
+     "score_text": "1173.67"
+    }
+   ]
+  },
+  {
+   "bib": "4",
+   "first_name": "Eero",
+   "last_name": "Nieminen",
+   "name": "Eero Nieminen",
+   "club": "Oulun Melojat",
+   "club_short": "Oulun Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 11,
+   "rank_text": "11",
+   "total": 2349.5,
+   "total_text": "2349.50",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1111.5,
+     "score_text": "1111.50"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1238,
+     "score_text": "1238.00"
+    }
+   ]
+  },
+  {
+   "bib": "8",
+   "first_name": "Liam",
+   "last_name": "Carter",
+   "name": "Liam Carter",
+   "club": "Turun Kanoottiklubi",
+   "club_short": "Turun Kanoottiklubi",
+   "has_club": true,
+   "ranked": true,
+   "rank": 12,
+   "rank_text": "12",
+   "total": 2293.5,
+   "total_text": "2293.50",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 987.83,
+     "score_text": "987.83"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1305.67,
+     "score_text": "1305.67"
+    }
+   ]
+  },
+  {
+   "bib": "6",
+   "first_name": "Lukas",
+   "last_name": "Huber",
+   "name": "Lukas Huber",
+   "club": "Kuopion Kanoottiklubi",
+   "club_short": "Kuopion Kanoottiklubi",
+   "has_club": true,
+   "ranked": true,
+   "rank": 13,
+   "rank_text": "13",
+   "total": 2256.17,
+   "total_text": "2256.17",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1236.67,
+     "score_text": "1236.67"
+    },
+    {
+     "number": 2,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1019.5,
+     "score_text": "1019.50"
+    }
+   ]
+  },
+  {
+   "bib": "15",
+   "first_name": "Joonas",
+   "last_name": "Laitinen",
+   "name": "Joonas Laitinen",
+   "club": "Turun Kanoottiklubi",
+   "club_short": "Turun Kanoottiklubi",
+   "has_club": true,
+   "ranked": true,
+   "rank": 14,
+   "rank_text": "14",
+   "total": 1280.83,
+   "total_text": "1280.83",
+   "on_water": false,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1280.83,
+     "score_text": "1280.83"
+    },
+    {
+     "number": 2,
+     "scored": false,
+     "counted": false,
+     "on_water": false,
+     "score": null,
+     "score_text": "–"
+    }
+   ]
+  },
+  {
+   "bib": "14",
+   "first_name": "Tuomas",
+   "last_name": "Koskinen",
+   "name": "Tuomas Koskinen",
+   "club": "Lahden Melojat",
+   "club_short": "Lahden Melojat",
+   "has_club": true,
+   "ranked": true,
+   "rank": 15,
+   "rank_text": "15",
+   "total": 1104,
+   "total_text": "1104.00",
+   "on_water": true,
+   "q": false,
+   "cut": false,
+   "runs": [
+    {
+     "number": 1,
+     "scored": true,
+     "counted": true,
+     "on_water": false,
+     "score": 1104,
+     "score_text": "1104.00"
+    },
+    {
+     "number": 2,
+     "scored": false,
+     "counted": false,
+     "on_water": true,
+     "score": null,
+     "score_text": "–"
+    }
+   ]
+  }
+ ],
+ "athlete_count": 15,
+ "q_count": 5
+}

@@ -1,0 +1,23 @@
+/* FreestyleResults – common base for streaming overlays (OBS / vMix browser source).
+   Each package adds its own theme.css on top of this. */
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;   /* keyed over the video */
+  overflow: hidden;
+}
+
+/* The overlay is drawn at a fixed size (1920×1080 by default) and scaled to the browser source. */
+.fr-stage {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: var(--fr-w, 1920px);
+  height: var(--fr-h, 1080px);
+  transform: scale(var(--fr-scale, 1));
+  transform-origin: 0 0;
+}
+
+[hidden] { display: none !important; }
+template { display: none; }

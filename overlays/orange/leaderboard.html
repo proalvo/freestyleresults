@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Event results – Orange</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+</head>
+<!-- 10 athletes at a time; with more, the pages change every 10 seconds (?rows= and ?cycle= override) -->
+<body data-fr-overlay="leaderboard" data-fr-rows="10" data-fr-cycle="10">
+  <div class="fr-stage">
+    <div class="center-stage">
+      <section class="panel leaderboard or-in" data-fr-class="no-q:!phase.has_advance" data-fr-var="--or-runs:run_count">
+        <div class="panel-bar"></div>
+        <div class="panel-head">
+          <div class="stack">
+            <div class="kicker" data-fr-text="competition.name"></div>
+            <div class="title"><span data-fr-text="event.name"></span> · <span data-fr-text="phase.name"></span> results</div>
+          </div>
+          <div class="chip" data-fr-if="!phase.complete">Live</div>
+        </div>
+
+        <div class="grid cols">
+          <span>Rank</span><span>Bib</span><span>Athlete</span>
+          <template data-fr-each="run_columns"><span class="r">Run <span data-fr-text="number"></span></span></template>
+          <span class="r">Score</span>
+          <span class="c" data-fr-if="phase.has_advance">Q</span>
+        </div>
+
+        <template data-fr-each="rows">
+          <div class="grid row row-zebra" data-fr-class="is-alt:$odd is-cut:cut is-on-water:on_water">
+            <span class="rank" data-fr-text="rank_text"></span>
+            <span class="bibno" data-fr-text="bib"></span>
+            <span class="who">
+              <span class="name" data-fr-text="name"></span>
+              <span class="club" data-fr-text="club"></span>
+            </span>
+            <template data-fr-each="runs">
+              <span class="run" data-fr-class="is-counted:counted is-on-water:on_water" data-fr-text="score_text"></span>
+            </template>
+            <span class="total" data-fr-text="total_text"></span>
+            <span class="q-cell" data-fr-if="$root.phase.has_advance"><span class="q" data-fr-if="q">Q</span></span>
+          </div>
+        </template>
+
+        <div class="panel-foot">
+          <span>
+            <span data-fr-if="phase.ranking_best">Ranking: Best score</span>
+            <span data-fr-if="phase.ranking_sum2">Ranking: Best 2 scores added</span>
+            <span data-fr-if="phase.has_advance"> · Top <span data-fr-text="phase.advance_count"></span> qualify</span>
+          </span>
+          <span><span data-fr-if="page.multi"><span data-fr-text="page.text"></span> · </span><span class="brand">FreestyleResults</span></span>
+        </div>
+      </section>
+    </div>
+  </div>
+</body>
+</html>

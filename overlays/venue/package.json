@@ -1,0 +1,13 @@
+{
+  "format": "freestyleresults.overlay",
+  "formatVersion": 1,
+  "name": "Venue Display",
+  "version": "1.0.0",
+  "description": "Full-screen displays for the big screen at the venue, for spectators and coaches. Black background with bright text, readable from far away: the athlete on the water with live score and seconds left, and the results of the phase. Names and clubs, no countries.",
+  "author": "FreestyleResults",
+  "resolution": "1920x1080",
+  "overlays": [
+    { "type": "athlete", "file": "display.html", "title": "Venue display", "description": "Full screen: bib, name and club; live score and seconds left; rank and earlier score. Between athletes: event, phase and group" },
+    { "type": "leaderboard", "file": "leaderboard.html", "title": "Venue results", "description": "Full screen: results of the phase with every run, score and Q; 8 athletes per page, pages change every 12 seconds" }
+  ]
+}

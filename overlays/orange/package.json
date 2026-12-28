@@ -1,0 +1,15 @@
+{
+  "format": "freestyleresults.overlay",
+  "formatVersion": 1,
+  "name": "Orange",
+  "version": "1.1.0",
+  "description": "Dark navy panels with white text and an orange accent. For national competitions: names and clubs, no countries.",
+  "author": "FreestyleResults",
+  "resolution": "1920x1080",
+  "overlays": [
+    { "type": "startlist", "file": "startlist.html", "title": "Start list", "description": "Athletes of the current group in start order, on the left" },
+    { "type": "athlete", "file": "athlete.html", "title": "Athlete on water", "description": "Bib, name and club bottom left; run, score and time bottom right" },
+    { "type": "groupresults", "file": "groupresults.html", "title": "Group results", "description": "Ranking of the current group, top left corner" },
+    { "type": "leaderboard", "file": "leaderboard.html", "title": "Event results", "description": "Ranking of the phase with every run, in the middle of the screen; 10 athletes per page" }
+  ]
+}

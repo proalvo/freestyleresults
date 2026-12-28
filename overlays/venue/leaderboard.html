@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Venue results – FreestyleResults</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+  <script src="fit.js" defer></script>
+</head>
+<!-- Big screen at the venue: results of the phase, the whole screen.
+     8 athletes at a time; with more, the pages change every 12 seconds (?rows= and ?cycle= override). -->
+<body data-fr-overlay="leaderboard" data-fr-rows="8" data-fr-cycle="12">
+  <div class="fr-stage">
+
+    <main class="board" data-fr-class="no-q:!phase.has_advance single:!page.multi" data-fr-var="--vd-runs:run_count" data-fr-attr="data-runs:run_count">
+      <header class="top">
+        <div class="where nowrap"><b data-fr-text="event.name"></b> · <span data-fr-text="phase.name"></span></div>
+        <div class="info nowrap">
+          <span data-fr-if="phase.ranking_best">Best score</span><span data-fr-if="phase.ranking_sum2">Best 2 scores added</span><span data-fr-if="phase.has_advance"> · Top <span class="num" data-fr-text="phase.advance_count"></span> qualify</span> <span class="page num" data-fr-if="page.multi" data-fr-text="page.text"></span>
+          <span class="live" data-fr-if="!phase.complete">Live</span>
+        </div>
+      </header>
+
+      <div class="grid cols">
+        <span class="c">Rank</span><span class="c">Bib</span><span>Athlete</span>
+        <template data-fr-each="run_columns"><span class="r">Run <span data-fr-text="number"></span></span></template>
+        <span class="r">Score</span>
+        <span class="c" data-fr-if="phase.has_advance">Q</span>
+      </div>
+
+      <template data-fr-each="rows">
+        <div class="grid row" data-fr-class="is-alt:$odd is-cut:cut is-on-water:on_water">
+          <span class="lb-rank num" data-fr-text="rank_text"></span>
+          <span class="lb-bibcell"><span class="lb-bib num" data-fr-text="bib"></span></span>
+          <span class="lb-who">
+            <span class="lb-name nowrap" data-fit="66:40" data-fit-short="self" data-fr-attr="data-first:first_name data-last:last_name" data-fr-text="name"></span>
+            <span class="lb-club nowrap" data-fit="38:24" data-fr-text="club" data-fr-if="has_club"></span>
+          </span>
+          <template data-fr-each="runs"><span class="lb-run num" data-fr-class="is-counted:counted is-on-water:on_water" data-fr-text="score_text"></span></template>
+          <span class="lb-total num" data-fr-text="total_text"></span>
+          <span class="lb-q-cell" data-fr-if="$root.phase.has_advance"><span class="lb-q" data-fr-if="q">Q</span></span>
+        </div>
+      </template>
+    </main>
+
+    <!-- No results to show yet -->
+    <div class="idle">
+      <div class="comp" data-fr-text="competition.display_name"></div>
+      <div class="phase" data-fr-if="phase"><span data-fr-text="event.name"></span> · <span data-fr-text="phase.name"></span></div>
+      <div class="group">Results will be shown here</div>
+    </div>
+
+  </div>
+</body>
+</html>

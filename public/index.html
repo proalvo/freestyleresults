@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FreestyleResults</title>
+  <link rel="icon" href="favicon.ico">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="app-header">
+    <img src="favicon.ico" alt="" class="app-logo">
+    <div class="app-title">
+      <span class="app-name" data-i18n="app.name">FreestyleResults</span>
+      <span class="app-title-sep" id="title-sep" hidden>/</span>
+      <span class="app-competition" id="active-competition"></span>
+    </div>
+    <span class="app-status" id="status" data-i18n="status.connecting"></span>
+  </header>
+
+  <nav class="app-menu" id="menu" data-i18n-aria="menu.label">
+    <a href="#/results" data-section="results" data-i18n="menu.results"></a>
+    <a href="#/competitions" data-section="competitions" data-i18n="menu.competitions"></a>
+    <a href="#/events" data-section="events" data-i18n="menu.events"></a>
+    <a href="#/athletes" data-section="athletes" data-i18n="menu.athletes"></a>
+    <a href="#/import" data-section="import" data-i18n="menu.import"></a>
+    <a href="#/rules" data-section="rules" data-i18n="menu.rules"></a>
+    <a href="#/judging" data-section="judging" data-i18n="menu.judging"></a>
+    <a href="#/streaming" data-section="streaming" data-i18n="menu.streaming"></a>
+    <a href="#/banners" data-section="banners" data-i18n="menu.banners"></a>
+    <a href="#/website" data-section="website" data-i18n="menu.website"></a>
+    <a href="#/about" data-section="about" data-i18n="menu.about"></a>
+  </nav>
+
+  <main class="app-content" id="content"></main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

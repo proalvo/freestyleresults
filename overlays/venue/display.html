@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Venue display – FreestyleResults</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+  <script src="fit.js" defer></script>
+</head>
+<!-- Big screen at the venue: the athlete on the water, live score and seconds left.
+     data-fr-hold: an accepted score stays at least 5 s before the next athlete is shown (?hold= overrides). -->
+<body data-fr-overlay="athlete" data-fr-hold="5">
+  <div class="fr-stage">
+
+    <!-- Athlete on the water -->
+    <main class="venue">
+      <header class="top">
+        <div class="where nowrap">
+          <b data-fr-text="event.name"></b> · <span data-fr-text="phase.name"></span><span data-fr-if="group"> · Group <span class="num" data-fr-text="group.number"></span> / <span class="num" data-fr-text="group.of"></span></span>
+        </div>
+        <div class="run">Run <span class="num" data-fr-text="run.number"></span></div>
+      </header>
+
+      <section class="who">
+        <div class="bib num" data-fr-text="athlete.bib"></div>
+        <div class="names">
+          <div class="name nowrap" data-fit="190:104" data-fit-short="athlete" data-fr-text="athlete.name"></div>
+          <div class="club nowrap" data-fit="80:52" data-fr-text="athlete.club" data-fr-if="athlete.has_club"></div>
+        </div>
+      </section>
+
+      <section class="main">
+        <!-- Left: live score during the run (judges' mean), final score once accepted -->
+        <div class="box score" data-fr-class="is-final:run.scored">
+          <!-- no label during the run; once accepted the score turns green with "Final score" -->
+          <div class="label" data-fr-if="run.scored">Final score <span class="tag" data-fr-if="best.is_new">New best</span></div>
+          <div class="big num nowrap" data-fit="360:240"><span data-fr-text="run.live_score_text"></span></div>
+        </div>
+
+        <!-- Right: seconds left during the run (runs are 45 or 60 s), rank once the score is accepted -->
+        <div class="box time" data-fr-if="run.on_water" data-fr-class="is-low:clock.low">
+          <div class="big num" data-fr-if="clock.has" data-fr-text="clock.seconds_text"></div>
+          <div class="big stale" data-fr-if="!clock.has">––</div>
+          <div class="bar" data-fr-var="--vd-progress:clock.progress_pct"><div></div></div>
+        </div>
+        <div class="box rank" data-fr-if="run.scored">
+          <div class="label">Rank</div>
+          <div class="big num" data-fr-text="standing.rank_text"></div>
+        </div>
+      </section>
+
+      <!-- Current ranking and earlier score; after the accepted score, the new phase score -->
+      <footer class="foot">
+        <!-- the rank is in the big box once the score is accepted -->
+        <span data-fr-if="standing.has" data-fr-class="is-off:run.scored"><span class="k">Rank</span> <span class="v num" data-fr-text="standing.rank_text"></span></span>
+        <span data-fr-if="standing.has">
+          <span class="k">
+            <span data-fr-if="phase.ranking_best">Best so far</span>
+            <span data-fr-if="phase.ranking_sum2">Total so far</span>
+          </span> <span class="v white num" data-fr-text="standing.score_text"></span>
+        </span>
+        <span data-fr-if="!standing.has"><span class="k">No score yet in this phase</span></span>
+        <span class="cut" data-fr-if="phase.has_advance">Top <span class="num" data-fr-text="phase.advance_count"></span> qualify</span>
+      </footer>
+    </main>
+
+    <!-- Between athletes: what is going on -->
+    <div class="idle">
+      <div class="comp" data-fr-text="competition.display_name"></div>
+      <div class="phase" data-fr-if="phase"><span data-fr-text="event.name"></span> · <span data-fr-text="phase.name"></span></div>
+      <div class="group" data-fr-if="group">Group <span class="num" data-fr-text="group.number"></span> / <span class="num" data-fr-text="group.of"></span></div>
+    </div>
+
+  </div>
+</body>
+</html>
