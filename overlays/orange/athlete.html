@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Athlete on water – Orange</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+</head>
+<!-- data-fr-hold: an accepted score stays at least 3 s before the next athlete is shown -->
+<body data-fr-overlay="athlete" data-fr-hold="3">
+  <div class="fr-stage">
+
+    <!-- Bottom left: who is on the water -->
+    <section class="athlete-id or-in from-left">
+      <div class="strip">
+        <span data-fr-text="event.name"></span> · <span data-fr-text="phase.name"></span>
+        <span data-fr-if="group"> · Group <span data-fr-text="group.number"></span> / <span data-fr-text="group.of"></span></span>
+      </div>
+      <div class="card">
+        <div class="bib-block">
+          <span class="label">Bib</span>
+          <span class="value" data-fr-text="athlete.bib"></span>
+        </div>
+        <div class="name-block">
+          <div class="name nowrap" data-fr-text="athlete.name"></div>
+          <div class="club nowrap" data-fr-text="athlete.club" data-fr-if="athlete.has_club"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom right: run, score and time -->
+    <section class="athlete-score or-in from-right">
+      <div class="run-block">
+        <div class="run tab">Run <span data-fr-text="run.number"></span></div>
+        <div data-fr-if="standing.has">
+          <div class="small">
+            <span data-fr-if="phase.ranking_best">Best so far</span>
+            <span data-fr-if="phase.ranking_sum2">Total so far</span>
+            · Rank <span data-fr-text="standing.rank_text"></span>
+          </div>
+          <div class="so-far" data-fr-text="standing.score_text"></div>
+        </div>
+      </div>
+
+      <!-- During the run: judges' mean score and time left, dark background -->
+      <div class="live-block" data-fr-if="run.on_water">
+        <span class="small">Score</span>
+        <span class="big" data-fr-text="run.live_score_text"></span>
+      </div>
+
+      <div class="time-block" data-fr-if="run.on_water" data-fr-class="is-low:clock.low">
+        <span class="small">Time left</span>
+        <span class="big" data-fr-text="clock.text" data-fr-if="clock.has"></span>
+        <span class="big" data-fr-if="!clock.has">––</span>
+        <div class="time-bar" data-fr-var="--or-progress:clock.progress_pct"><div></div></div>
+      </div>
+
+      <!-- Accepted by the head judge: final score, light background -->
+      <div class="score-block" data-fr-if="run.scored">
+        <span class="small">Final score</span>
+        <span class="final-line">
+          <span class="big" data-fr-text="run.score_text"></span>
+          <span class="tag" data-fr-if="best.is_new">New best</span>
+        </span>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

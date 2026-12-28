@@ -1,0 +1,49 @@
+{
+  "name": "freestyleresults",
+  "productName": "FreestyleResults",
+  "version": "1.0.0",
+  "description": "Scoring application for freestyle kayaking",
+  "main": "main.js",
+  "license": "UNLICENSED",
+  "scripts": {
+    "start": "electron .",
+    "postinstall": "electron-builder install-app-deps",
+    "dist:win": "electron-builder --win",
+    "dist:linux": "electron-builder --linux"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.4.1",
+    "express": "^5.1.0",
+    "qrcode": "^1.5.4",
+    "socket.io": "^4.8.1"
+  },
+  "devDependencies": {
+    "electron": "^38.2.0",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "fi.freestyleresults.app",
+    "productName": "FreestyleResults",
+    "files": [
+      "main.js",
+      "preload.js",
+      "src/**",
+      "launcher/**",
+      "public/**",
+      "db/schema.sql",
+      "rulesets/**",
+      "overlays/**",
+      "assets/**"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/favicon.ico"
+    },
+    "linux": {
+      "target": "AppImage",
+      "icon": "assets/icon.png",
+      "category": "Utility"
+    }
+  }
+}
+

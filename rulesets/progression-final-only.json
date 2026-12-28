@@ -1,0 +1,26 @@
+{
+  "format": "freestyleresults.progression",
+  "formatVersion": 2,
+  "id": "af677ac9-2ef2-55b4-89da-03d44a99cfd6",
+  "code": "FINAL-ONLY",
+  "name": "Final only",
+  "version": "2",
+  "description": "One final, any number of athletes",
+  "athletes": {
+    "min": null,
+    "max": null
+  },
+  "official": false,
+  "locked": true,
+  "tieAtCut": "tie_break",
+  "phases": [
+    {
+      "id": "e7b0c5b2-0578-5301-85e5-5c701415df09",
+      "type": "final",
+      "name": "Final",
+      "ranking": "best",
+      "advance": null,
+      "startOrder": "seed"
+    }
+  ]
+}

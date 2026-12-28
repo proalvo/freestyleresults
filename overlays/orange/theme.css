@@ -1,0 +1,299 @@
+/* Orange – FreestyleResults streaming overlays.
+   Dark navy panels, white type, one orange accent. Drawn for 1920×1080.
+   Change the look here: the tokens below are used by all four overlays.
+   Fonts: Barlow Condensed and Inter (SIL Open Font License, see fonts/), bundled so the
+   overlays work without an internet connection. */
+
+@font-face { font-family: 'Orange Condensed'; font-style: normal; font-weight: 500; font-display: block; src: url(fonts/barlow-condensed-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Orange Condensed'; font-style: normal; font-weight: 500; font-display: block; src: url(fonts/barlow-condensed-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Orange Condensed'; font-style: normal; font-weight: 600; font-display: block; src: url(fonts/barlow-condensed-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Orange Condensed'; font-style: normal; font-weight: 600; font-display: block; src: url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Orange Condensed'; font-style: normal; font-weight: 700; font-display: block; src: url(fonts/barlow-condensed-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Orange Condensed'; font-style: normal; font-weight: 700; font-display: block; src: url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Orange Text'; font-style: normal; font-weight: 400; font-display: block; src: url(fonts/inter-latin-ext-400-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Orange Text'; font-style: normal; font-weight: 400; font-display: block; src: url(fonts/inter-latin-400-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Orange Text'; font-style: normal; font-weight: 500; font-display: block; src: url(fonts/inter-latin-ext-500-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Orange Text'; font-style: normal; font-weight: 500; font-display: block; src: url(fonts/inter-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Orange Text'; font-style: normal; font-weight: 600; font-display: block; src: url(fonts/inter-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Orange Text'; font-style: normal; font-weight: 600; font-display: block; src: url(fonts/inter-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+/* ---- Tokens ----------------------------------------------------------- */
+:root {
+  --or-accent: #ff7a1a;          /* bib, time bar, scores */
+  --or-on-accent: #0b1826;       /* text on the accent */
+  --or-panel: rgba(11, 24, 38, 0.94);
+  --or-panel-2: #13293d;         /* second shade: column heads, run block */
+  --or-text: #ffffff;
+  --or-text-2: #dbe3ea;
+  --or-muted: #b8c4d0;           /* clubs, labels (8:1 on the panel) */
+  --or-dim: #93a4b5;             /* runs that don't count */
+  --or-line: rgba(255, 255, 255, 0.12);
+  --or-zebra: rgba(255, 255, 255, 0.05);
+  --or-highlight: rgba(255, 255, 255, 0.14);
+  --or-chip: #ffffff;
+  --or-q: #6cc4ff;
+  --or-radius: 6px;
+  --or-safe: 96px;               /* action-safe margin at 1920×1080 */
+  --or-cond: 'Orange Condensed', 'Barlow Condensed', 'Arial Narrow', sans-serif;
+  --or-sans: 'Orange Text', Inter, Arial, sans-serif;
+}
+
+body {
+  font-family: var(--or-sans);
+  color: var(--or-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.cond { font-family: var(--or-cond); }
+.tab { font-variant-numeric: tabular-nums; }
+.nowrap { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* ---- In and out --------------------------------------------------------- */
+.or-in {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+.fr-visible .or-in { opacity: 1; transform: none; }
+.or-in.from-left { transform: translateX(-24px); }
+.or-in.from-right { transform: translateX(24px); }
+.fr-visible .or-in.from-left, .fr-visible .or-in.from-right { transform: none; }
+
+/* ---- Shared parts ------------------------------------------------------- */
+.panel {
+  position: absolute;
+  background: var(--or-panel);
+  border-radius: var(--or-radius);
+  overflow: hidden;
+}
+.panel-bar { height: 6px; background: var(--or-accent); }
+.panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 24px;
+  padding: 22px 32px 18px;
+  border-bottom: 1px solid var(--or-line);
+}
+.panel-head .stack { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.panel-foot {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 32px;
+  border-top: 1px solid var(--or-line);
+  font-size: 18px;
+  color: var(--or-muted);
+}
+.brand { font-weight: 600; color: var(--or-text-2); }
+.kicker { font-size: 18px; color: var(--or-muted); }
+.title { font-family: var(--or-cond); font-size: 52px; font-weight: 700; line-height: 1; }
+.subtitle { font-family: var(--or-cond); font-size: 28px; font-weight: 500; color: var(--or-text-2); }
+.chip {
+  flex: none;
+  font-family: var(--or-cond);
+  font-variant-numeric: tabular-nums;
+  font-size: 28px;
+  font-weight: 700;
+  padding: 6px 16px;
+  border-radius: 4px;
+  background: var(--or-chip);
+  color: var(--or-on-accent);
+  white-space: nowrap;
+}
+.bib {
+  justify-self: start;
+  min-width: 44px;
+  padding: 2px 12px;
+  border-radius: 4px;
+  background: var(--or-accent);
+  color: var(--or-on-accent);
+  font-family: var(--or-cond);
+  font-variant-numeric: tabular-nums;
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+}
+.tag {
+  flex: none;
+  padding: 0 8px;
+  border-radius: 3px;
+  background: var(--or-accent);
+  color: var(--or-on-accent);
+  font-family: var(--or-cond);
+  font-size: 18px;
+  font-weight: 700;
+}
+.row-zebra.is-alt { background: var(--or-zebra); }
+.row-zebra.is-on-water { background: var(--or-highlight); }
+
+/* ---- 1. Start list (left) --------------------------------------------- */
+.startlist { left: var(--or-safe); top: 200px; width: 700px; }
+.startlist .row {
+  display: grid;
+  grid-template-columns: 48px 96px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  height: 84px;
+  padding: 0 32px;
+}
+.startlist .order { font-family: var(--or-cond); font-size: 32px; font-weight: 600; color: var(--or-muted); }
+.startlist .who { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.startlist .name { font-family: var(--or-cond); font-size: 36px; font-weight: 600; line-height: 1.05; }
+.startlist .club { font-size: 18px; color: var(--or-muted); }
+.startlist .name-line { display: flex; align-items: center; gap: 12px; min-width: 0; }
+
+/* ---- 2. Athlete on water (bottom left + bottom right) ----------------- */
+.athlete-id { left: var(--or-safe); bottom: 80px; position: absolute; display: flex; flex-direction: column; align-items: flex-start; }
+.athlete-id .strip {
+  background: var(--or-panel);
+  color: var(--or-text-2);
+  font-family: var(--or-cond);
+  font-size: 24px;
+  font-weight: 500;
+  padding: 6px 20px;
+  border-radius: var(--or-radius) var(--or-radius) 0 0;
+}
+.athlete-id .card { display: flex; height: 150px; border-radius: 0 var(--or-radius) var(--or-radius) var(--or-radius); overflow: hidden; }
+.athlete-id .bib-block {
+  width: 130px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: var(--or-accent);
+  color: var(--or-on-accent);
+  font-family: var(--or-cond);
+  font-variant-numeric: tabular-nums;
+}
+.athlete-id .bib-block .label { font-size: 20px; font-weight: 600; }
+.athlete-id .bib-block .value { font-size: 72px; font-weight: 700; line-height: 0.95; }
+.athlete-id .name-block {
+  min-width: 420px;
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 40px 0 32px;
+  background: var(--or-panel);
+}
+.athlete-id .name { font-family: var(--or-cond); font-size: 64px; font-weight: 600; line-height: 1; }
+.athlete-id .club { font-size: 24px; color: var(--or-muted); }
+
+.athlete-score { right: var(--or-safe); bottom: 80px; position: absolute; display: flex; height: 150px; border-radius: var(--or-radius); overflow: hidden; }
+.athlete-score .run-block {
+  width: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 28px;
+  background: var(--or-panel-2);
+}
+.athlete-score .run { font-family: var(--or-cond); font-size: 30px; font-weight: 600; }
+.athlete-score .small { font-size: 18px; color: var(--or-muted); }
+.athlete-score .so-far { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 38px; font-weight: 600; line-height: 1.05; }
+.athlete-score .live-block,
+.athlete-score .time-block {
+  width: 270px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 10px;
+  padding: 0 28px;
+  background: var(--or-panel);
+}
+.athlete-score .live-block { border-right: 1px solid var(--or-line); }
+/* Final score replaces the live score and the time: same width, light background. */
+.athlete-score .score-block {
+  width: 540px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 28px;
+  background: #ffffff;
+  color: var(--or-on-accent);
+  animation: or-final 0.4s ease-out;
+}
+.athlete-score .score-block .small { color: #3d4d5c; font-weight: 500; }
+.athlete-score .final-line { display: flex; align-items: center; gap: 20px; }
+.athlete-score .big { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 72px; font-weight: 700; line-height: 0.9; }
+.athlete-score .score-block .big { font-size: 84px; }
+.athlete-score .time-block.is-low .big { color: var(--or-accent); }
+.athlete-score .time-bar { height: 8px; border-radius: 4px; background: rgba(255, 255, 255, 0.18); overflow: hidden; }
+.athlete-score .time-bar > div { height: 8px; width: var(--or-progress, 0%); background: var(--or-accent); transition: width 0.9s linear; }
+.athlete-score .tag { font-size: 26px; padding: 2px 12px; }
+@keyframes or-final { from { background: var(--or-accent); } to { background: #ffffff; } }
+
+/* ---- 3. Group results (top left) ------------------------------------- */
+.groupresults { left: var(--or-safe); top: 64px; width: 540px; }
+.groupresults .panel-bar { height: 5px; }
+.groupresults .panel-head { align-items: baseline; padding: 16px 24px 12px; }
+.groupresults .panel-head .title { font-size: 34px; }
+.groupresults .panel-head .subtitle { font-size: 22px; }
+.groupresults .row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr) 120px;
+  align-items: center;
+  gap: 12px;
+  height: 56px;
+  padding: 0 24px;
+}
+.groupresults .rank { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 28px; font-weight: 700; }
+.groupresults .is-on-water .rank { color: var(--or-accent); }
+.groupresults .name-line { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.groupresults .name { font-family: var(--or-cond); font-size: 28px; font-weight: 600; }
+.groupresults .score { justify-self: end; font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 30px; font-weight: 600; }
+.groupresults .panel-foot { padding: 10px 24px; font-size: 16px; }
+
+/* ---- 4. Event results (centre) --------------------------------------- */
+.center-stage { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; }
+.leaderboard { position: relative; width: 1280px; }
+.leaderboard .panel-head { padding: 22px 36px 18px; border-bottom: 0; }
+.leaderboard .grid {
+  display: grid;
+  grid-template-columns: 56px 70px minmax(0, 1fr) repeat(var(--or-runs, 3), 120px) 140px 56px;
+  align-items: center;
+  gap: 12px;
+  padding: 0 36px;
+}
+.leaderboard.no-q .grid { grid-template-columns: 56px 70px minmax(0, 1fr) repeat(var(--or-runs, 3), 120px) 140px; }
+.leaderboard .cols {
+  height: 40px;
+  background: var(--or-panel-2);
+  font-family: var(--or-cond);
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--or-muted);
+}
+.leaderboard .row { height: 60px; border-bottom: 3px solid transparent; }
+.leaderboard .row.is-cut { border-bottom: 3px dashed var(--or-accent); }
+.leaderboard .r { text-align: right; }
+.leaderboard .c { text-align: center; }
+.leaderboard .rank { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 32px; font-weight: 700; }
+.leaderboard .bibno { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 26px; font-weight: 600; color: var(--or-muted); }
+.leaderboard .who { display: flex; align-items: baseline; gap: 14px; min-width: 0; white-space: nowrap; overflow: hidden; }
+.leaderboard .name { font-family: var(--or-cond); font-size: 32px; font-weight: 600; }
+.leaderboard .club { font-size: 17px; color: var(--or-muted); overflow: hidden; text-overflow: ellipsis; }
+.leaderboard .run { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 28px; font-weight: 500; color: var(--or-dim); text-align: right; }
+.leaderboard .run.is-counted { font-weight: 700; color: var(--or-text); }
+.leaderboard .run.is-on-water { color: var(--or-accent); }
+.leaderboard .total { font-family: var(--or-cond); font-variant-numeric: tabular-nums; font-size: 34px; font-weight: 700; color: var(--or-accent); text-align: right; }
+.leaderboard .q-cell { display: flex; justify-content: center; }
+.leaderboard .q {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--or-q);
+  color: var(--or-on-accent);
+  font-family: var(--or-sans);
+  font-size: 18px;
+  font-weight: 700;
+}
+.leaderboard .panel-foot { padding: 14px 36px; }

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; script-src 'self'">
+  <title>FreestyleResults</title>
+  <link rel="stylesheet" href="launcher.css">
+</head>
+<body>
+  <main class="launcher">
+    <header class="brand">
+      <img class="brand-logo" src="../assets/favicon.ico" alt="FR">
+      <div class="brand-text">
+        <h1 id="app-name">FreestyleResults</h1>
+        <p id="app-version">Version</p>
+      </div>
+    </header>
+
+    <section class="fields">
+      <div class="field">
+        <span class="label">Language:</span>
+        <span class="value" id="language">EN</span>
+      </div>
+
+      <label class="field" for="port">
+        <span class="label">Port</span>
+        <input id="port" type="number" min="1024" max="65535" inputmode="numeric">
+      </label>
+
+      <label class="field" for="address">
+        <span class="label">Address</span>
+        <input id="address" type="text" readonly>
+      </label>
+
+      <div class="field">
+        <span class="label">App data</span>
+        <span class="value value-path" id="app-data"></span>
+      </div>
+
+      <p class="error" id="error" role="alert" hidden></p>
+    </section>
+
+    <footer class="actions">
+      <button id="launch" class="btn btn-launch" type="button">Launch User Interface</button>
+      <button id="quit" class="btn btn-quit" type="button">Quit</button>
+    </footer>
+  </main>
+  <script src="launcher.js"></script>
+</body>
+</html>

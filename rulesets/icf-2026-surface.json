@@ -1,0 +1,734 @@
+{
+  "format": "freestyleresults.ruleset",
+  "formatVersion": 1,
+  "id": "7024e6fe-54e3-5402-b40a-84cbe952379d",
+  "code": "ICF-2026-SURFACE",
+  "name": "ICF 2026 Surface",
+  "version": "2026.2",
+  "discipline": "surface",
+  "official": true,
+  "locked": true,
+  "source": "ICF Canoe Freestyle 2026 Rules Appendices 1-3",
+  "bonuses": [
+    {
+      "id": "98bfada9-6684-57a5-91d9-5fe33a90ac32",
+      "code": "CLEAN",
+      "name": "Clean",
+      "label": "Clean"
+    },
+    {
+      "id": "d059628d-cfc7-5147-ac87-a133b01d8223",
+      "code": "SUPER_CLEAN",
+      "name": "Super Clean",
+      "label": "Super Clean",
+      "requires": "CLEAN"
+    },
+    {
+      "id": "5f7a714a-f90e-5edb-9e64-ab5322c4147c",
+      "code": "AIR",
+      "name": "Air",
+      "label": "Air"
+    },
+    {
+      "id": "beddd30c-0601-5d40-80a7-9d83193a5e23",
+      "code": "HUGE",
+      "name": "Huge",
+      "label": "Huge"
+    },
+    {
+      "id": "d9e95968-bfe0-5584-a209-c466ddcc2c2b",
+      "code": "STYLE",
+      "name": "Style",
+      "label": "Style"
+    },
+    {
+      "id": "8e19b362-2861-5abe-a3c5-9ced0a99e772",
+      "code": "LINK",
+      "name": "Link",
+      "label": "Link"
+    }
+  ],
+  "moves": [
+    {
+      "id": "0a4b5dd5-5bda-5536-aff8-ea012b1ceb76",
+      "code": "SHUVIT",
+      "name": "Shuvit",
+      "label": "Shuvit",
+      "base": 5,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "a1fd382d-81af-5b76-89a8-e42ee55d8fa6",
+      "code": "SPIN",
+      "name": "Spin",
+      "label": "Spin",
+      "base": 10,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 10,
+        "SUPER_CLEAN": 10,
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "9275f94f-f3d4-5e7a-a985-d3a66110c104",
+      "code": "ROUNDHOUSE",
+      "name": "Roundhouse",
+      "label": "Roundhouse",
+      "base": 15,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 10,
+        "SUPER_CLEAN": 10,
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "65c8b419-fba0-54bb-a956-21df7cf13d5e",
+      "code": "BACK_ROUNDHOUSE",
+      "name": "Back Roundhouse",
+      "label": "Back Roundhouse",
+      "base": 20,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 10,
+        "SUPER_CLEAN": 10,
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "d3a6cf1a-4ddc-536e-a5e1-93af8fb2f46e",
+      "code": "BLUNT",
+      "name": "Blunt",
+      "label": "Blunt",
+      "base": 50,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "2bd4fb56-9f07-5e7a-b162-8fe9209454b3",
+      "code": "BACK_BLUNT",
+      "name": "Back Blunt",
+      "label": "Back Blunt",
+      "base": 70,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "e36f504f-c1a7-510a-854d-b2fbcc82bb9a",
+      "code": "PAN_AM",
+      "name": "Pan Am",
+      "label": "Pan Am",
+      "base": 110,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "f8e26832-fa63-53f5-8e1a-f44ecb5148ce",
+      "code": "BACK_PAN_AM",
+      "name": "Back Pan Am",
+      "label": "Back Pan Am",
+      "base": 130,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "9a3b0084-6e1e-5bc2-806d-5e05b8c54d8d",
+      "code": "DONKEY_FLIP",
+      "name": "Donkey Flip",
+      "label": "Donkey Flip",
+      "base": 80,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "f516b60e-5f1e-529f-89dd-0645048aade0",
+      "code": "AIR_SCREW",
+      "name": "Air Screw",
+      "label": "Air Screw",
+      "base": 140,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "089e29ab-3c05-5253-96a4-1895d5f1a368",
+      "code": "FELIX",
+      "name": "Felix",
+      "label": "Felix",
+      "base": 40,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "LINK": 20
+      }
+    },
+    {
+      "id": "63f8e6e7-87d9-5c9a-832e-c393c211778d",
+      "code": "FLIP_TURN",
+      "name": "Flip Turn",
+      "label": "Flip Turn",
+      "base": 90,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "4440744a-0f98-5eb5-a998-d9ab0270ec0f",
+      "code": "HELIX",
+      "name": "Helix",
+      "label": "Helix",
+      "base": 150,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "d2325396-68ec-527c-a281-2116f7ca6080",
+      "code": "PIROUETTE",
+      "name": "Pirouette / Orbit",
+      "label": "Pirouette",
+      "base": 25,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 10,
+        "SUPER_CLEAN": 10,
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "a53f4339-11af-535a-b220-374729906143",
+      "code": "CARTWHEEL",
+      "name": "Cartwheel",
+      "label": "Cartwheel",
+      "base": 30,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 10,
+        "SUPER_CLEAN": 10,
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "1f7a3d86-5c42-5cc2-a1e7-2c7202f8d6e0",
+      "code": "SPLIT_WHEEL",
+      "name": "Split-wheel",
+      "label": "Split-wheel",
+      "base": 40,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "6b29cc8c-bff7-5c9d-9938-388ace87b677",
+      "code": "WOO_TRICKY",
+      "name": "Woo Tricky",
+      "label": "Woo Tricky",
+      "base": 120,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "7bcc1086-3219-5933-be82-b15de2bbb721",
+      "code": "TRICKY_WOO",
+      "name": "Tricky Woo",
+      "label": "Tricky Woo",
+      "base": 160,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "4563353d-d411-55f8-8861-fe313c3ce72a",
+      "code": "TRICKY_LOOP",
+      "name": "Tricky-Loop",
+      "label": "Tricky-Loop",
+      "base": 180,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "594a0432-430e-54ae-9ad9-b41e01b5c090",
+      "code": "LOOP",
+      "name": "Loop",
+      "label": "Loop",
+      "base": 60,
+      "sided": false,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "11619a26-674b-525c-a1f0-7175be94b12d",
+      "code": "BACK_LOOP",
+      "name": "Back Loop",
+      "label": "Back Loop",
+      "base": 90,
+      "sided": false,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "582ba43b-50c8-57c1-80a0-c31f76aa9f16",
+      "code": "SPACE_GODZILLA",
+      "name": "Space Godzilla",
+      "label": "Space Godzilla",
+      "base": 100,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "fb7c1d78-6701-579c-abc8-3e1904f3f574",
+      "code": "MC_NASTY",
+      "name": "Mc Nasty / Pistol Flip",
+      "label": "Mc Nasty",
+      "base": 120,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "129e4ca1-e174-54e4-a6bb-2ae504d84840",
+      "code": "THREE_POINT_LOOP",
+      "name": "Three Point Loop / Backloop-Loop",
+      "label": "3-Point Loop",
+      "base": 170,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "62a263c0-66cd-514c-b08e-dacb17c8a649",
+      "code": "LUNAR_ORBIT",
+      "name": "Lunar Orbit / Back Mc Nasty",
+      "label": "Lunar Orbit",
+      "base": 150,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "3f6af266-c16b-5286-bb9d-604e3b4d310f",
+      "code": "LUNAR_LOOP",
+      "name": "Lunar-Loop",
+      "label": "Lunar-Loop",
+      "base": 170,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "3329f520-fbcd-5d16-b0f9-e9ca819979ee",
+      "code": "PHONICS_MONKEY",
+      "name": "Phonics Monkey",
+      "label": "Phonics Monkey",
+      "base": 140,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "b31c8dfd-9f27-55cb-a844-c867554f7a3a",
+      "code": "GEDI_FLIP",
+      "name": "Gedi Flip",
+      "label": "Gedi Flip",
+      "base": 160,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "bc1cf75b-0a91-5f2b-bd74-7501e28a1da0",
+      "code": "VADA_FLIP",
+      "name": "Vada Flip",
+      "label": "Vada Flip",
+      "base": 180,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "cc67434a-f534-5442-9ec1-05a885441326",
+      "code": "SIDE_KICK",
+      "name": "Side Kick",
+      "label": "Side Kick",
+      "base": 80,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "a8c15c3e-88e5-54de-a5d3-eb9160708de0",
+      "code": "SASQUATCH",
+      "name": "Sasquatch",
+      "label": "Sasquatch",
+      "base": 80,
+      "sided": false,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "59ebac9b-68da-536f-aeb0-4aa66f7dd12b",
+      "code": "SILLY_FLIP",
+      "name": "Silly Flip",
+      "label": "Silly Flip",
+      "base": 170,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "48e70f05-1cc8-5f0a-bb3d-21cee2c9c314",
+      "code": "TROPHY_1",
+      "name": "Trophy Move 1",
+      "label": "Trophy 1",
+      "base": 60,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "2a695428-5821-5dd9-8eae-d4e022b20ed8",
+      "code": "TROPHY_2",
+      "name": "Trophy Move 2",
+      "label": "Trophy 2",
+      "base": 120,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "c41c1a65-e437-5a63-80c6-845c97899bf4",
+      "code": "TROPHY_3",
+      "name": "Trophy Move 3",
+      "label": "Trophy 3",
+      "base": 180,
+      "sided": true,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 50,
+        "SUPER_CLEAN": 10,
+        "AIR": 40,
+        "HUGE": 50,
+        "LINK": 30,
+        "STYLE": 30
+      }
+    },
+    {
+      "id": "b604dc4e-425e-5af4-96c0-84fbb8f0782f",
+      "code": "ENTRY_1",
+      "name": "Entry 1",
+      "label": "Entry 1",
+      "base": 30,
+      "sided": false,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 10,
+        "SUPER_CLEAN": 10,
+        "AIR": 10,
+        "HUGE": 20,
+        "LINK": 10
+      }
+    },
+    {
+      "id": "0f53a4fa-8877-5193-a230-cf7a34728582",
+      "code": "ENTRY_2",
+      "name": "Entry 2",
+      "label": "Entry 2",
+      "base": 50,
+      "sided": false,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    },
+    {
+      "id": "fd85e864-967a-5526-846c-cf6a0b57a7ee",
+      "code": "ENTRY_3",
+      "name": "Entry 3",
+      "label": "Entry 3",
+      "base": 80,
+      "sided": false,
+      "maxPerRun": 1,
+      "bonuses": {
+        "CLEAN": 30,
+        "SUPER_CLEAN": 10,
+        "AIR": 30,
+        "HUGE": 40,
+        "LINK": 20,
+        "STYLE": 20
+      }
+    }
+  ],
+  "groups": [
+    {
+      "id": "af535965-0b08-55f7-9a6c-d4f00a81aab0",
+      "code": "ENTRY_TROPHY",
+      "name": "Entry & Trophy",
+      "moves": [
+        "ENTRY_1",
+        "ENTRY_2",
+        "ENTRY_3",
+        "TROPHY_1",
+        "TROPHY_2",
+        "TROPHY_3"
+      ]
+    },
+    {
+      "id": "6d89aa07-48fa-5de9-a347-224f983e6428",
+      "code": "WAVE",
+      "name": "Wave",
+      "moves": [
+        "SHUVIT",
+        "SPIN",
+        "ROUNDHOUSE",
+        "BACK_ROUNDHOUSE",
+        "BLUNT",
+        "BACK_BLUNT",
+        "PAN_AM",
+        "BACK_PAN_AM",
+        "FELIX",
+        "DONKEY_FLIP",
+        "SIDE_KICK",
+        "SASQUATCH",
+        "FLIP_TURN",
+        "AIR_SCREW",
+        "HELIX",
+        "SILLY_FLIP"
+      ]
+    },
+    {
+      "id": "2e8e301f-826f-5c99-bc94-1ea5ab5c7233",
+      "code": "HOLE",
+      "name": "Hole",
+      "moves": [
+        "PIROUETTE",
+        "CARTWHEEL",
+        "SPLIT_WHEEL",
+        "LOOP",
+        "BACK_LOOP",
+        "SPACE_GODZILLA",
+        "MC_NASTY",
+        "WOO_TRICKY",
+        "PHONICS_MONKEY",
+        "LUNAR_ORBIT",
+        "TRICKY_WOO",
+        "GEDI_FLIP",
+        "THREE_POINT_LOOP",
+        "LUNAR_LOOP",
+        "TRICKY_LOOP",
+        "VADA_FLIP"
+      ]
+    }
+  ]
+}

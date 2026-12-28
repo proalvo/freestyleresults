@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Overlay kit test – lists</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+</head>
+<!-- Lists (data-fr-each) with bound elements after them, in the same parent:
+     like the headers and the footer of overlays/orange/leaderboard.html. -->
+<body data-fr-overlay="leaderboard" data-fr-rows="2">
+  <div class="fr-stage">
+    <div id="cols">
+      <span>Athlete</span>
+      <template data-fr-each="run_columns"><span class="col">Run <span data-fr-text="number"></span></span></template>
+      <span id="score" data-fr-text="label"></span>
+      <span id="q" data-fr-if="phase.has_advance">Q</span>
+    </div>
+    <template data-fr-each="rows">
+      <div class="row">
+        <span class="name" data-fr-text="name"></span>
+        <template data-fr-each="runs"><span class="run" data-fr-text="score_text"></span></template>
+        <span class="total" data-fr-text="total_text"></span>
+      </div>
+    </template>
+    <div id="page" data-fr-text="page.text"></div>
+    <div id="phase" data-fr-text="phase.name"></div>
+  </div>
+</body>
+</html>
