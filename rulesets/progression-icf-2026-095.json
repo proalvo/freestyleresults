@@ -1,0 +1,46 @@
+{
+  "format": "freestyleresults.progression",
+  "formatVersion": 2,
+  "id": "e79ed29c-3c81-5e6d-8553-ecb05dd98a74",
+  "code": "ICF-2026-95-109",
+  "name": "ICF 2026 · 95–109 athletes",
+  "version": "2026.1",
+  "group": "ICF 2026",
+  "description": "Heats, semi-final and final for 95–109 athletes; top 35 advance from the heats",
+  "athletes": {
+    "min": 95,
+    "max": 109
+  },
+  "official": true,
+  "locked": true,
+  "tieAtCut": "tie_break",
+  "source": "ICF Canoe Freestyle 2026 Rules Appendices 7-8",
+  "phases": [
+    {
+      "id": "c85022a8-c4d1-5f12-bd31-777a76fa1831",
+      "type": "prelim",
+      "name": "Heats",
+      "ranking": "sum2",
+      "advance": 35,
+      "zeroScoreAdvance": false,
+      "startOrder": "seed"
+    },
+    {
+      "id": "09a75de4-d68d-559b-9e66-3073c21f24ff",
+      "type": "semi",
+      "name": "Semi-final",
+      "ranking": "sum2",
+      "advance": 5,
+      "zeroScoreAdvance": false,
+      "startOrder": "reverse_rank"
+    },
+    {
+      "id": "17a0c1e1-6c13-5770-a06a-fd5ebcf92f22",
+      "type": "final",
+      "name": "Final",
+      "ranking": "best",
+      "advance": null,
+      "startOrder": "reverse_rank"
+    }
+  ]
+}

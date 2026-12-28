@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Start list – Orange</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+</head>
+<body data-fr-overlay="startlist">
+  <div class="fr-stage">
+    <section class="panel startlist or-in from-left">
+      <div class="panel-bar"></div>
+      <div class="panel-head">
+        <div class="stack">
+          <div class="kicker" data-fr-text="competition.name"></div>
+          <div class="title">Start list</div>
+          <div class="subtitle"><span data-fr-text="event.name"></span> · <span data-fr-text="phase.name"></span></div>
+        </div>
+        <div class="chip" data-fr-if="group">Group <span data-fr-text="group.number"></span> / <span data-fr-text="group.of"></span></div>
+      </div>
+
+      <template data-fr-each="athletes">
+        <div class="row row-zebra" data-fr-class="is-alt:$odd is-on-water:on_water">
+          <div class="order tab" data-fr-text="order"></div>
+          <div class="bib" data-fr-text="bib"></div>
+          <div class="who">
+            <div class="name-line">
+              <span class="name nowrap" data-fr-text="name"></span>
+              <span class="tag" data-fr-if="on_water">On water</span>
+            </div>
+            <div class="club nowrap" data-fr-text="club" data-fr-if="has_club"></div>
+          </div>
+        </div>
+      </template>
+
+      <div class="panel-foot">
+        <span>
+          <span data-fr-if="phase.ranking_best">Best score counts</span>
+          <span data-fr-if="phase.ranking_sum2">Best 2 scores added</span>
+        </span>
+        <span class="brand">FreestyleResults</span>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

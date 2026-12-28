@@ -1,0 +1,315 @@
+{
+    "raceId": "59h3i8h5ei9c4",
+    "count": 2,
+    "registrations": [
+        {
+            "date": "2024-01-23",
+            "distance": "K1W45",
+            "serie": "N K1",
+            "ageGroup": "Yleinen",
+            "entries": [
+                {
+                    "teamName": "Tampereen Vihuri",
+                    "participants": [
+                        {
+                            "name": "Riitta Koskinen",
+                            "club": ""
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Lieksan Melojat",
+                    "participants": [
+                        {
+                            "name": "Laila Virtanen",
+                            "club": ""
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Tuus-Melojat",
+                    "participants": [
+                        {
+                            "name": "Maija Mela",
+                            "club": ""
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "date": "2024-01-23",
+            "distance": "K1M45",
+            "serie": "M K1",
+            "ageGroup": "Yleinen",
+            "entries": [
+                {
+                    "teamName": "Oulun Seudun Melojat",
+                    "participants": [
+                        {
+                            "name": "Mikko Pahkala",
+                            "club": "Oulun Seudun Melojat"
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Tuus-Melojat",
+                    "participants": [
+                        {
+                            "name": "Kari Nykänen",
+                            "club": ""
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Kyrönjoen Koskihäjyt",
+                    "participants": [
+                        {
+                            "name": "Olli Nyrhilä",
+                            "club": ""
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Kohina -koskimelonta",
+                    "participants": [
+                        {
+                            "name": "Tuomo Rautio",
+                            "club": "Kohina -koskimelonta"
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Joensuun Kauhojat",
+                    "participants": [
+                        {
+                            "name": "Juhani Kalsi",
+                            "club": ""
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Oulun Seudun Melojat",
+                    "participants": [
+                        {
+                            "name": "Tommi Matila",
+                            "club": "Oulun Seudun Melojat"
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Merimelojat",
+                    "participants": [
+                        {
+                            "name": "Jyri Hämäläinen",
+                            "club": "Merimelojat"
+                        }
+                    ]
+                },
+                {
+                    "teamName": "Melanvilauttajat",
+                    "participants": [
+                        {
+                            "name": "Ville Eronen",
+                            "club": ""
+                        }
+                    ]
+                }
+            ]
+        }
+    ],
+    "startLists": [
+        {
+            "id": "627gab6565be",
+            "name": "K1W45",
+            "date": "2024-01-23",
+            "type": "Yhteislähtö",
+            "competitors": [
+                {
+                    "startOrder": 1,
+                    "competitionNumber": 501,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Lieksan Melojat",
+                    "participants": [
+                        {
+                            "name": "Laila Virtanen",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "N K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1W45"
+                },
+                {
+                    "startOrder": 2,
+                    "competitionNumber": 502,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Tuus-Melojat",
+                    "participants": [
+                        {
+                            "name": "Maija Mela",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "N K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1W45"
+                },
+                {
+                    "startOrder": 3,
+                    "competitionNumber": 503,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Tampereen Vihuri",
+                    "participants": [
+                        {
+                            "name": "Riitta Koskinen",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "N K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1W45"
+                }
+            ]
+        },
+        {
+            "id": "ei7gfh04ag35f",
+            "name": "K1M45",
+            "date": "2024-01-23",
+            "type": "Yhteislähtö",
+            "competitors": [
+                {
+                    "startOrder": 1,
+                    "competitionNumber": 401,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Tuus-Melojat",
+                    "participants": [
+                        {
+                            "name": "Kari Nykänen",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 2,
+                    "competitionNumber": 402,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Melanvilauttajat",
+                    "participants": [
+                        {
+                            "name": "Ville Eronen",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 3,
+                    "competitionNumber": 403,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Kyrönjoen Koskihäjyt",
+                    "participants": [
+                        {
+                            "name": "Olli Nyrhilä",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 4,
+                    "competitionNumber": 404,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Oulun Seudun Melojat",
+                    "participants": [
+                        {
+                            "name": "Mikko Pahkala",
+                            "club": "Oulun Seudun Melojat"
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 5,
+                    "competitionNumber": 405,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Joensuun Kauhojat",
+                    "participants": [
+                        {
+                            "name": "Juhani Kalsi",
+                            "club": ""
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 6,
+                    "competitionNumber": 406,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Oulun Seudun Melojat",
+                    "participants": [
+                        {
+                            "name": "Tommi Matila",
+                            "club": "Oulun Seudun Melojat"
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 7,
+                    "competitionNumber": 407,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Kohina -koskimelonta",
+                    "participants": [
+                        {
+                            "name": "Tuomo Rautio",
+                            "club": "Kohina -koskimelonta"
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                },
+                {
+                    "startOrder": 8,
+                    "competitionNumber": 408,
+                    "startTime": null,
+                    "status": null,
+                    "teamName": "Merimelojat",
+                    "participants": [
+                        {
+                            "name": "Jyri Hämäläinen",
+                            "club": "Merimelojat"
+                        }
+                    ],
+                    "serie": "M K1",
+                    "ageGroup": "Yleinen",
+                    "distance": "K1M45"
+                }
+            ]
+        }
+    ]
+}

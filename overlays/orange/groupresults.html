@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Group results – Orange</title>
+  <link rel="stylesheet" href="/overlay-kit/overlay.css">
+  <link rel="stylesheet" href="theme.css">
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/overlay-kit/overlay.js" defer></script>
+</head>
+<body data-fr-overlay="groupresults">
+  <div class="fr-stage">
+    <section class="panel groupresults or-in from-left">
+      <div class="panel-bar"></div>
+      <div class="panel-head">
+        <div class="title tab">Group <span data-fr-text="group.number"></span> / <span data-fr-text="group.of"></span></div>
+        <div class="subtitle nowrap"><span data-fr-text="event.name"></span> · <span data-fr-text="phase.name"></span></div>
+      </div>
+
+      <template data-fr-each="rows">
+        <div class="row row-zebra" data-fr-class="is-alt:$odd is-on-water:on_water">
+          <div class="rank" data-fr-text="rank_text"></div>
+          <div class="name-line">
+            <span class="name nowrap" data-fr-text="name"></span>
+            <span class="tag" data-fr-if="on_water">On water</span>
+          </div>
+          <div class="score" data-fr-text="score_text"></div>
+        </div>
+      </template>
+
+      <div class="panel-foot">
+        <span data-fr-if="group.has_runs">
+          Run <span data-fr-text="group.run_number"></span>
+          <span data-fr-if="group.run_in_progress">in progress</span>
+          <span data-fr-if="!group.run_in_progress">done</span>
+        </span>
+        <span data-fr-if="!group.has_runs">Before run 1</span>
+        <span>
+          <span data-fr-if="phase.ranking_best">Best score</span>
+          <span data-fr-if="phase.ranking_sum2">Best 2 scores added</span>
+        </span>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

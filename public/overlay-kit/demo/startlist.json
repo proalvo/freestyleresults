@@ -1,0 +1,88 @@
+{
+ "type": "startlist",
+ "visible": true,
+ "competition": {
+  "name": "[Competition name]",
+  "short_name": "",
+  "display_name": "[Competition name]"
+ },
+ "event": {
+  "code": "K1M",
+  "name": "K1 Men"
+ },
+ "phase": {
+  "id": "demo-phase",
+  "name": "Semi-final",
+  "status": "running",
+  "ranking": "sum2",
+  "ranking_best": false,
+  "ranking_sum2": true,
+  "advance_count": 5,
+  "has_advance": true,
+  "complete": false
+ },
+ "group": {
+  "number": 3,
+  "of": 3,
+  "run_number": 2,
+  "has_runs": true,
+  "run_in_progress": true
+ },
+ "athletes": [
+  {
+   "bib": "11",
+   "first_name": "Otto",
+   "last_name": "Lehtonen",
+   "name": "Otto Lehtonen",
+   "club": "Imatran Koskimelojat",
+   "club_short": "Imatran Koskimelojat",
+   "has_club": true,
+   "order": 1,
+   "on_water": false
+  },
+  {
+   "bib": "12",
+   "first_name": "Niko",
+   "last_name": "Salo",
+   "name": "Niko Salo",
+   "club": "Tampereen Kanoottiklubi",
+   "club_short": "Tampereen Kanoottiklubi",
+   "has_club": true,
+   "order": 2,
+   "on_water": false
+  },
+  {
+   "bib": "13",
+   "first_name": "Matias",
+   "last_name": "Hämäläinen",
+   "name": "Matias Hämäläinen",
+   "club": "Oulun Melojat",
+   "club_short": "Oulun Melojat",
+   "has_club": true,
+   "order": 3,
+   "on_water": false
+  },
+  {
+   "bib": "14",
+   "first_name": "Tuomas",
+   "last_name": "Koskinen",
+   "name": "Tuomas Koskinen",
+   "club": "Lahden Melojat",
+   "club_short": "Lahden Melojat",
+   "has_club": true,
+   "order": 4,
+   "on_water": true
+  },
+  {
+   "bib": "15",
+   "first_name": "Joonas",
+   "last_name": "Laitinen",
+   "name": "Joonas Laitinen",
+   "club": "Turun Kanoottiklubi",
+   "club_short": "Turun Kanoottiklubi",
+   "has_club": true,
+   "order": 5,
+   "on_water": false
+  }
+ ]
+}

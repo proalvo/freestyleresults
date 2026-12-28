@@ -1,0 +1,28 @@
+{
+  "format": "freestyleresults.progression",
+  "formatVersion": 2,
+  "id": "28c7b8b6-d8e1-5a13-a3b0-212fac4c3170",
+  "code": "ICF-2026-01-09",
+  "name": "ICF 2026 · 1–9 athletes",
+  "version": "2026.1",
+  "group": "ICF 2026",
+  "description": "Final only, for fewer than 10 athletes",
+  "athletes": {
+    "min": 1,
+    "max": 9
+  },
+  "official": true,
+  "locked": true,
+  "tieAtCut": "tie_break",
+  "source": "ICF Canoe Freestyle 2026 Rules Appendices 7-8",
+  "phases": [
+    {
+      "id": "72fb40f1-a75e-5c80-b974-ba3a3dd13218",
+      "type": "final",
+      "name": "Final",
+      "ranking": "best",
+      "advance": null,
+      "startOrder": "seed"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+/* Venue Display – FreestyleResults big screen at the venue, for spectators and coaches:
+   display.html (athlete on the water) and leaderboard.html (results of the phase).
+   Full screen, black background, bright text: readable from far away and in daylight.
+   Drawn for 1920×1080 and scaled to the screen; areas outside 16:9 stay black.
+   Change the look here: the tokens below are used by the whole display.
+   Font: Barlow Condensed (SIL Open Font License, see fonts/OFL.txt), bundled so the
+   display works without an internet connection. */
+
+@font-face { font-family: 'Venue Condensed'; font-style: normal; font-weight: 600; font-display: block; src: url(fonts/barlow-condensed-latin-ext-600-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Venue Condensed'; font-style: normal; font-weight: 600; font-display: block; src: url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Venue Condensed'; font-style: normal; font-weight: 700; font-display: block; src: url(fonts/barlow-condensed-latin-ext-700-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Venue Condensed'; font-style: normal; font-weight: 700; font-display: block; src: url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+@font-face { font-family: 'Venue Condensed'; font-style: normal; font-weight: 800; font-display: block; src: url(fonts/barlow-condensed-latin-ext-800-normal.woff2) format('woff2'); unicode-range: U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF; }
+@font-face { font-family: 'Venue Condensed'; font-style: normal; font-weight: 800; font-display: block; src: url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2'); unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD; }
+
+:root {
+  --vd-bg: #000000;
+  --vd-text: #ffffff;          /* name, live score */
+  --vd-sub: #e3e7ec;           /* club, smaller info */
+  --vd-label: #b9c1cc;         /* small labels ("Score", "Time left") */
+  --vd-line: #3a3f47;          /* thin lines between areas */
+  --vd-yellow: #ffd60a;        /* bib, time, rank */
+  --vd-green: #3dff7d;         /* final score */
+  --vd-red: #ff4b3e;           /* 10 s or less */
+  --vd-cyan: #3fd8ff;          /* club */
+  --vd-font: 'Venue Condensed', 'Arial Narrow', Arial, sans-serif;
+}
+
+/* The display is the whole screen, not keyed over video: centred, black around it
+   when the screen isn't 16:9. */
+html, body { background: var(--vd-bg); }
+.fr-stage {
+  left: calc((100vw - var(--fr-w, 1920px) * var(--fr-scale, 1)) / 2);
+  top: calc((100vh - var(--fr-h, 1080px) * var(--fr-scale, 1)) / 2);
+}
+body { color: var(--vd-text); font-family: var(--vd-font); -webkit-font-smoothing: antialiased; }
+.num { font-variant-numeric: tabular-nums lining-nums; }
+.nowrap { white-space: nowrap; overflow: hidden; text-overflow: clip; }
+
+.venue {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-rows: 104px 360px 1fr 128px;
+  padding: 0 64px;
+}
+
+/* ---- Top strip: event, phase, group, run (small) ---------------------- */
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  border-bottom: 3px solid var(--vd-line);
+  font-size: 56px;
+  font-weight: 600;
+  color: var(--vd-sub);
+}
+.top .where { min-width: 0; flex: 1; }
+.top .where b { color: var(--vd-text); font-weight: 700; }
+.top .run { flex: none; color: var(--vd-yellow); font-weight: 700; }
+
+/* ---- Athlete on the water: bib and name (big) -------------------------- */
+.who {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  min-width: 0;
+  border-bottom: 3px solid var(--vd-line);
+}
+.bib {
+  flex: none;
+  min-width: 280px;
+  height: 270px;
+  padding: 0 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--vd-yellow);
+  color: #000;
+  border-radius: 12px;
+  font-size: 236px;
+  font-weight: 800;
+  line-height: 1;
+}
+.names { min-width: 0; flex: 1; display: flex; flex-direction: column; gap: 6px; }
+.name { font-size: 190px; font-weight: 800; line-height: 1; letter-spacing: -1px; }
+.club { font-size: 80px; font-weight: 600; line-height: 1.05; color: var(--vd-cyan); }
+
+/* ---- Score and seconds left (biggest) ---------------------------------- */
+.main {
+  display: grid;
+  grid-template-columns: 1fr 560px;   /* a score has up to 7 characters, the seconds 2 */
+  min-height: 0;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+  padding: 0 8px;
+}
+.box + .box { border-left: 3px solid var(--vd-line); padding-left: 56px; }
+.label { font-size: 60px; font-weight: 600; color: var(--vd-label); line-height: 1; margin-bottom: 6px; }
+.big { font-size: 360px; font-weight: 800; line-height: 0.95; letter-spacing: -2px; }
+.time .big { font-size: 400px; }
+
+.score .big { color: var(--vd-text); }
+.score.is-final .label { color: var(--vd-green); }
+.score.is-final .big { color: var(--vd-green); }
+.tag {
+  display: inline-block;
+  margin-left: 12px;
+  padding: 6px 18px;
+  border-radius: 8px;
+  background: var(--vd-green);
+  color: #000;
+  font-size: 50px;
+  font-weight: 800;
+  vertical-align: top;
+}
+
+.time .big { color: var(--vd-yellow); }
+.time.is-low .big { color: var(--vd-red); }
+.time .stale { color: var(--vd-label); }
+.bar { margin-top: 18px; height: 30px; border-radius: 15px; background: #24282e; overflow: hidden; }
+.bar > div { height: 100%; width: var(--vd-progress, 0%); background: var(--vd-yellow); transition: width 0.9s linear; }
+.time.is-low .bar > div { background: var(--vd-red); }
+
+.rank .big { color: var(--vd-yellow); }
+
+/* ---- Bottom strip: current ranking and earlier score (smaller) --------- */
+.foot {
+  display: flex;
+  align-items: center;
+  gap: 72px;
+  border-top: 3px solid var(--vd-line);
+  font-size: 68px;
+  font-weight: 600;
+  color: var(--vd-sub);
+}
+.foot .k { color: var(--vd-label); }
+.foot .v { color: var(--vd-yellow); font-weight: 800; }
+.foot .v.white { color: var(--vd-text); }
+.foot .is-off { display: none; }
+.foot .cut { margin-left: auto; color: var(--vd-label); font-size: 56px; }
+
+/* ==== Results of the phase (leaderboard.html) ============================
+   8 athletes per page, the whole screen: rank, bib, name and club, every run, score, Q.
+   Own class names (lb-…), so nothing of the athlete screen above applies to the rows. */
+.board {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 0 64px 20px;
+}
+.board .top { flex: none; height: 104px; }
+.board .top .info { flex: none; white-space: nowrap; font-size: 50px; color: var(--vd-label); }
+.board .top .page { display: inline-block; margin-left: 36px; color: var(--vd-text); font-weight: 700; }
+.board .top .live {
+  display: inline-block;
+  margin-left: 36px;
+  padding: 4px 18px;
+  border-radius: 8px;
+  background: var(--vd-red);
+  color: #000;
+  font-weight: 800;
+}
+
+.board .grid {
+  display: grid;
+  grid-template-columns: 96px 138px minmax(0, 1fr) repeat(var(--vd-runs, 2), var(--vd-run-w)) 262px 88px;
+  align-items: center;
+  column-gap: 18px;
+  padding: 0 12px;
+}
+.board.no-q .grid { grid-template-columns: 96px 138px minmax(0, 1fr) repeat(var(--vd-runs, 2), var(--vd-run-w)) 262px; }
+.board .cols {
+  flex: none;
+  height: 66px;
+  font-size: 42px;
+  font-weight: 600;
+  color: var(--vd-label);
+  border-bottom: 3px solid var(--vd-line);
+}
+/* More than 3 runs: narrower run columns with smaller numbers, so the names keep their room.
+   (data-runs = number of run columns; 7 or more is not expected.) */
+.board { --vd-run-w: 186px; }
+.board[data-runs="4"] { --vd-run-w: 150px; }
+.board[data-runs="5"] { --vd-run-w: 128px; }
+.board[data-runs="6"] { --vd-run-w: 112px; }
+.board[data-runs="4"] .lb-run, .board[data-runs="4"] .cols .r { font-size: 46px; }
+.board[data-runs="5"] .lb-run, .board[data-runs="5"] .cols .r { font-size: 39px; }
+.board[data-runs="6"] .lb-run, .board[data-runs="6"] .cols .r { font-size: 34px; }
+.board .r { text-align: right; }
+.board .c { text-align: center; }
+
+.board .row {
+  flex: none;
+  height: 108px;
+  border-bottom: 2px solid #1c1f24;
+}
+/* Everyone fits on one page (e.g. a final): the rows share the screen, up to 150 px each */
+.board.single .row { flex: 1 1 0; max-height: 150px; }
+.board .row.is-alt { background: #0d0f12; }
+.board .row.is-on-water { background: #1f1c05; box-shadow: inset 10px 0 0 var(--vd-yellow); }
+/* The qualifying cut: a bright line under the last athlete who advances */
+.board .row.is-cut { border-bottom: 6px solid var(--vd-green); }
+
+.lb-rank { font-size: 76px; font-weight: 800; text-align: center; line-height: 1; }
+.lb-bibcell { display: flex; justify-content: center; }
+.lb-bib {
+  min-width: 108px;
+  padding: 2px 10px;
+  border-radius: 8px;
+  background: var(--vd-yellow);
+  color: #000;
+  font-size: 58px;
+  font-weight: 800;
+  line-height: 1.15;
+  text-align: center;
+}
+.lb-who { min-width: 0; display: flex; flex-direction: column; justify-content: center; }
+.lb-name { font-size: 66px; font-weight: 800; line-height: 1.02; }
+.lb-club { font-size: 38px; font-weight: 600; line-height: 1.1; color: var(--vd-cyan); text-overflow: ellipsis; }   /* a club too long even at 24 px ends with … */
+
+/* Runs: the ones that count are white, the others grey */
+.lb-run { font-size: 56px; font-weight: 600; color: #8f98a5; text-align: right; line-height: 1; }
+.lb-run.is-counted { color: var(--vd-text); font-weight: 700; }
+.lb-run.is-on-water { color: var(--vd-yellow); }
+.lb-total { font-size: 76px; font-weight: 800; color: var(--vd-yellow); text-align: right; line-height: 1; }
+
+.lb-q-cell { display: flex; justify-content: center; }
+.lb-q {
+  width: 70px;
+  height: 70px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--vd-green);
+  color: #000;
+  font-size: 54px;
+  font-weight: 800;
+}
+
+/* ---- Nothing to show: between athletes / no results yet ----------------- */
+.idle {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  padding: 0 100px;
+  text-align: center;
+}
+.idle .comp { font-size: 120px; font-weight: 800; line-height: 1.05; }
+.idle .phase { font-size: 80px; font-weight: 700; color: var(--vd-yellow); }
+.idle .group { font-size: 64px; font-weight: 600; color: var(--vd-sub); }
+
+body.fr-hidden .venue, body.fr-hidden .board { display: none; }
+body.fr-visible .idle { display: none; }
+
+/* A new athlete or a new score fades in quickly; nothing flashes. */
+@keyframes vd-in { from { opacity: 0; } to { opacity: 1; } }
+.venue, .board, .idle { animation: vd-in 0.35s ease-out; }
+@media (prefers-reduced-motion: reduce) { .venue, .board, .idle { animation: none; } .bar > div { transition: none; } }

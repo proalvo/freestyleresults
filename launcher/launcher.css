@@ -1,0 +1,103 @@
+/* FreestyleResults – launcher window */
+:root {
+  --color-launch: #0027be;
+  --color-launch-hover: #001f99;
+  --color-quit: #717171;
+  --color-quit-hover: #5e5e5e;
+  --color-text: #000000;
+  --color-border: #8a8a8a;
+  --color-readonly: #ececec;
+  --color-error: #b00020;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  height: 100%;
+  background: #ffffff;
+  color: var(--color-text);
+  font-family: Arial, "Liberation Sans", Helvetica, sans-serif;
+  user-select: none;
+}
+
+.launcher {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 48px 36px;
+}
+
+/* Logo + name + version */
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  margin-bottom: 28px;
+}
+.brand-logo { width: 84px; height: 84px; flex: none; }
+.brand-text h1 {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.2px;
+}
+.brand-text p { margin: 8px 0 0 2px; font-size: 19px; }
+
+/* Fields */
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.field { display: flex; flex-direction: column; }
+.label { font-size: 15px; margin: 0 0 4px 2px; }
+.value { font-size: 19px; padding: 8px 6px; }
+/* A long folder path wraps instead of running off the window */
+.value-path { overflow-wrap: anywhere; }
+
+input {
+  font: inherit;
+  font-size: 19px;
+  height: 48px;
+  padding: 0 10px;
+  color: var(--color-text);
+  background: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  user-select: text;
+}
+input:focus { outline: 2px solid var(--color-launch); outline-offset: 0; }
+input[readonly] { background: var(--color-readonly); cursor: text; }
+input[readonly]:focus { outline: none; }
+input.invalid { border-color: var(--color-error); }
+
+/* Hide number spinners: the port is typed */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button { -webkit-appearance: none; margin: 0; }
+
+.error { margin: 0; color: var(--color-error); font-size: 14px; }
+
+/* Buttons */
+.actions {
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.btn {
+  height: 48px;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #ffffff;
+  font: inherit;
+  font-size: 21px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.btn:focus-visible { outline: 3px solid #7aa2ff; outline-offset: 2px; }
+.btn-launch { background: var(--color-launch); border-color: #0020a0; }
+.btn-launch:hover { background: var(--color-launch-hover); }
+.btn-launch:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-quit { background: var(--color-quit); border-color: #9a9a9a; }
+.btn-quit:hover { background: var(--color-quit-hover); }
